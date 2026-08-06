@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="description" content="Submit a demonstration NoeQuar product order request.">
+    <title>Order request | NoeQuar</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <script src="assets/js/main.js" defer></script>
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <!-- Header Navigation -->
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="index.html" aria-label="NoeQuar home">
+                <span class="brand-mark">NQ</span><span>NoeQuar</span>
+            </a>
+            <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+                <span class="sr-only">Open navigation</span>☰
+            </button>
+            <nav id="primary-nav" class="primary-nav" aria-label="Primary navigation">
+                <a href="index.html">Home</a>
+                <a href="collections.html">Collections</a>
+                <a href="accessories.html">Accessories</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main id="main">
+        <!-- Page Hero Section -->
+        <section class="page-hero">
+            <div class="container">
+                <p class="eyebrow">Educational checkout</p>
+                <h1>Order request</h1>
+                <p class="lead">Select a product and review the estimated total. No payment or real reservation is created.</p>
+            </div>
+        </section>
+
+        <!-- Order Form & Summary Section -->
+        <section class="section">
+            <div class="container order-grid">
+                <!-- Customer Details Form -->
+                <form class="form-card" id="order-form" novalidate onsubmit="alert('Thank you for shopping with NoeQuar. Your order has been received and is being prepared with care.');">
+                    <h2>Customer details</h2>
+                    
+                    <label for="product">Product</label>
+                    <select id="product" name="product" required></select>
+                    
+                    <div class="two-columns">
+                        <div>
+                            <label for="quantity">Quantity</label>
+                            <input id="quantity" name="quantity" type="number" min="1" max="10" value="1" required>
+                        </div>
+                        <div>
+                            <label for="phone">Phone</label>
+                            <input id="phone" name="phone" type="tel" autocomplete="tel" required>
+                        </div>
+                    </div>
+                    
+                    <label for="customer-name">Full name</label>
+                    <input id="customer-name" name="customerName" autocomplete="name" required>
+                    
+                    <label for="address">Delivery address</label>
+                    <textarea id="address" name="address" rows="4" autocomplete="street-address" required></textarea>
+                    
+                    <label for="notes">Order notes</label>
+                    <textarea id="notes" name="notes" rows="3"></textarea>
+
+<div class="payment-section">
+    <h4>Payment Method</h4>
+    <div class="payment-options">
+    <label class="payment-item">
+        <input type="radio" name="payment" value="kpay" onchange="showPaymentInfo()">
+        KPay
+    </label>
+
+    <label class="payment-item">
+        <input type="radio" name="payment" value="wave" onchange="showPaymentInfo()">
+        Wave Pay
+    </label>
+
+    <label class="payment-item">
+        <input type="radio" name="payment" value="aya" onchange="showPaymentInfo()">
+        AYA Pay
+    </label>
+
+    <label class="payment-item">
+        <input type="radio" name="payment" value="cod" onchange="showPaymentInfo()">
+        Cash on Delivery
+    </label>
+
+    <div id="paymentInfo" class="payment-info"></div>
+</div>    
+</div>              
+                    <button class="button" type="submit">Submit order request</button>
+                    <p class="form-status" role="status"></p>
+                </form>
+
+                <!-- Order Summary Sidebar -->
+                <aside class="order-summary" aria-live="polite">
+                    <img id="summary-image" src="assets/images/products/product-20.webp" alt="Selected product">
+                    <p class="eyebrow" id="summary-category">Collection</p>
+                    <h2 id="summary-name">Selected product</h2>
+                    <dl>
+                        <div>
+                            <dt>Unit price</dt>
+                            <dd id="summary-price">0 MMK</dd>
+                        </div>
+                        <div>
+                            <dt>Quantity</dt>
+                            <dd id="summary-quantity">1</dd>
+                        </div>
+                        <div class="total">
+                            <dt>Estimated total</dt>
+                            <dd id="summary-total">0 MMK</dd>
+                        </div>
+                    </dl>
+                    
+                    <p class="notice">Thank you! We appreciate your support and hope you love your new item.</p>
+                </aside>
+            </div>
+        </section>
+
+        <!-- Order Page Specific Scripts -->
+        <script src="assets/js/products.js"></script>
+        <script src="assets/js/order.js"></script>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div>
+                <a class="brand brand--footer" href="index.html">
+                    <span class="brand-mark">NQ</span><span>NoeQuar</span>
+                </a>
+                <p>Contemporary bags and accessories selected for everyday confidence.</p>
+                <div class="social-link">
+                    <a href="https://www.facebook.com/" calss="icon-link"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="https://www.instrgram.com/" calss="icon-link"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://www.tiktok.com/" calss="icon-link"><i class="fa-brands fa-tiktok"></i></a>
+                </div>
+            </div>
+            <div>
+                <h2>Explore</h2>
+                <a href="index.html">Home</a>
+                <a href="collections.html">Collections</a>
+                <a href="accessories.html">Accessories</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div>
+                <h2>Contact</h2>
+                <a href="mailto:hello@noequar.example">noequar@gamil.com</a>
+                <a href="tel:+959000000000">+95 9 000 000 000</a>
+                <p>Myanmar</p>
+            </div>
+        </div>
+        <p class="copyright">© 2026 NoeQuar. Designed by Su Nadi Phyo.</p>
+    </footer>
+</body>
+</html>
